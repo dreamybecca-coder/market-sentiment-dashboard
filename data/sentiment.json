@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28 15:46",
+ "asOf": "2026-11-28 22:36",
  "status": {
   "level": "red",
   "headline": "信用利差 **3.77%**（30日 **+54bp**）：降风险触发区",
@@ -1055,7 +1055,7 @@
  "errors": [
   "Yahoo %5EVXV（已降级）: 429 Too Many Requests",
   "Yahoo %5EVIX（已降级）: 429 Too Many Requests",
-  "Yahoo %5ENDX（已降级）: yahoo time budget exhausted",
+  "Yahoo %5ENDX（预算耗尽，已降级）",
   "Yahoo SPY（预算耗尽，已降级）",
   "Yahoo TLT（预算耗尽，已降级）",
   "Yahoo RSP（预算耗尽，已降级）",
