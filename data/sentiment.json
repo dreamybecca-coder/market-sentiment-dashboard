@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29 06:15",
+ "asOf": "2026-11-29 22:35",
  "status": {
   "level": "red",
   "headline": "信用利差 **3.77%**（30日 **+54bp**）：降风险触发区",
@@ -11,16 +11,10 @@
     "text": "信用利差 **3.77%**（30日 **+54bp**）：降风险触发区",
     "context": [
      {
-      "title": "Brown Advisory National Municipal B…",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4972083-brown-advisorynational-municipal-bond-q3-2026-commentary?source=feed_all_articles",
-      "tag": "🔴 快讯"
-     },
-     {
-      "title": "Our Rate-Hike Economy: Sizzling Pri…",
-      "source": "Wolf Street",
-      "url": "https://wolfstreet.com/2026/11/25/our-rate-hike-economy-sizzling-private-sector-economic-growth-hot-inflation/",
-      "tag": "🟡 深度分析"
+      "title": "Bank of Korea Resumes Rate Hikes as…",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXZSVVFTbjZKSnNJM0RpSFVGXzV3VHhTUV8za1dmUkhCSDdtcTdLS1VaaS1KLTZ4LVJYLXRhYnQxRHhtNEhVMldlY3VUXzJaYmgyem02SktTb0hocmpsVVN0QndKNDdVZktvSTRsVWJjTUp0Um5SNVdsUVlEQy1NeXlOZWlsbWNwV05Vd1llTU5lamV5YUhDcmhhQVhNTVhSRWQwVms2NmNKMFNsTmc?oc=5",
+      "tag": "🟠 报道"
      }
     ]
    },
@@ -1055,7 +1049,7 @@
  "errors": [
   "Yahoo %5EVXV（已降级）: 429 Too Many Requests",
   "Yahoo %5EVIX（已降级）: 429 Too Many Requests",
-  "Yahoo %5ENDX（已降级）: yahoo time budget exhausted",
+  "Yahoo %5ENDX（预算耗尽，已降级）",
   "Yahoo SPY（预算耗尽，已降级）",
   "Yahoo TLT（预算耗尽，已降级）",
   "Yahoo RSP（预算耗尽，已降级）",
