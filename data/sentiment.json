@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13 06:17",
+ "asOf": "2026-12-13 15:48",
  "status": {
   "level": "red",
   "headline": "信用利差 **3.76%**（30日 **+50bp**）：降风险触发区",
@@ -11,10 +11,16 @@
     "text": "信用利差 **3.76%**（30日 **+50bp**）：降风险触发区",
     "context": [
      {
-      "title": "Berkshire-backed Mitsui gears up fo…",
-      "source": "Financial Times Economy",
-      "url": "https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1",
-      "tag": "🟡 深度分析"
+      "title": "Fed Hikes Rates - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Fa1hGSXE3anV2UXJocDJielV0Qm5ZMGhBeno1bWpQdGRTX0tUUXViY2pXam1XX2hYaUY0eG9XY1F1SXkyNWpwR0ZELXBVVHZLd0ZxNHQ3WDJzb011RVJWVjE4Zm9JNmJheUFwZExVVQ?oc=5",
+      "tag": "🟠 报道"
+     },
+     {
+      "title": "Forensic Analysis Reveals Chip Orig…",
+      "source": "IEEE Spectrum AI",
+      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+      "tag": "📊 研究报告"
      }
     ]
    },
