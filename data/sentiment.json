@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18 06:17",
+ "asOf": "2026-12-18 15:49",
  "status": {
   "level": "red",
   "headline": "信用利差 **3.89%**（30日 **+57bp**）：降风险触发区",
@@ -11,16 +11,16 @@
     "text": "信用利差 **3.89%**（30日 **+57bp**）：降风险触发区",
     "context": [
      {
-      "title": "Oracle: 146% Cloud Growth Can't Mas…",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978448-oracle-146-percent-cloud-growth-cant-mask-a-24-4-billion-free-cash-flow-hole?source=feed_all_articles",
-      "tag": "📊 研究报告"
+      "title": "Japan’s Inflation Picks Up on Elect…",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+      "tag": "🟠 报道"
      },
      {
-      "title": "Corporate America to boost prices s…",
-      "source": "Financial Times Economy",
-      "url": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
-      "tag": "🟡 深度分析"
+      "title": "Ingot We Trust: Musk’s Moves Toward…",
+      "source": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+      "tag": "📊 研究报告"
      }
     ]
    },
@@ -28,7 +28,7 @@
     "key": "cn_ai_lead",
     "level": "yellow",
     "actionable": false,
-    "text": "A股科创50 60日 **-17.1%**：A股科技 7 月已见顶，历史领先美股 AI 调整——全球 AI 链条的前沿警报"
+    "text": "A股科创50 60日 **-16.3%**：A股科技 7 月已见顶，历史领先美股 AI 调整——全球 AI 链条的前沿警报"
    }
   ],
   "alertCount": 2
@@ -182,9 +182,9 @@
   {
    "symbol": "NDX",
    "name": "纳指综合（NDX 降级）",
-   "price": 23448.5,
-   "changePct": 1.48,
-   "date": "2026-12-16"
+   "price": 24420.18,
+   "changePct": 4.14,
+   "date": "2026-12-17"
   },
   {
    "symbol": "VIX",
@@ -350,18 +350,18 @@
  "sectors": {
   "sox": {
    "name": "费城半导体 SOX",
-   "value": 9370.0,
-   "date": "2026-12-16",
-   "d20": -2.83,
-   "d60": -26.16,
+   "value": 10180.0,
+   "date": "2026-12-17",
+   "d20": 5.46,
+   "d60": -18.78,
    "what": "全球半导体景气的一线温度计——你的 AI/科技敞口的真实位置在这里，不在 SPX。"
   },
   "rut": {
    "name": "罗素2000 小盘股",
-   "value": 2607.0,
-   "date": "2026-12-16",
-   "d20": -3.52,
-   "d60": -9.8,
+   "value": 2668.0,
+   "date": "2026-12-17",
+   "d20": -1.71,
+   "d60": -6.02,
    "what": "对利率最敏感的指数。它比 SPX 先跌，是利率冲击是否传导到实体经济的验证器。"
   },
   "ndxrel": {
@@ -375,47 +375,47 @@
  "cnMarket": {
   "kc50": {
    "name": "科创50",
-   "value": 1340.12,
-   "date": "2026-12-17",
-   "d1": -0.27,
-   "d20": 5.46,
-   "d60": -17.08
+   "value": 1343.9,
+   "date": "2026-12-18",
+   "d1": 0.28,
+   "d20": 9.16,
+   "d60": -16.34
   },
   "cyb": {
    "name": "创业板指",
-   "value": 2366.47,
-   "date": "2026-12-17",
-   "d1": 0.31,
-   "d20": 3.19,
-   "d60": -28.54
+   "value": 2338.39,
+   "date": "2026-12-18",
+   "d1": -1.19,
+   "d20": 5.71,
+   "d60": -29.1
   },
   "sh": {
    "name": "上证指数",
-   "value": 3616.04,
-   "date": "2026-12-17",
-   "d1": -0.17,
-   "d20": 1.07,
-   "d60": -7.08
+   "value": 3619.74,
+   "date": "2026-12-18",
+   "d1": 0.1,
+   "d20": 2.43,
+   "d60": -6.6
   },
   "cnsemi": {
    "name": "半导体板块",
-   "value": 2197.44,
-   "date": "2026-12-17",
-   "d1": 0.48,
-   "d20": 7.5,
-   "d60": -20.32
+   "value": 2176.95,
+   "date": "2026-12-18",
+   "d1": -0.93,
+   "d20": 14.34,
+   "d60": -20.85
   },
   "lead": {
-   "kc50VsSox60d": 9.1,
+   "kc50VsSox60d": 2.4,
    "note": "科创50 与 SOX 的 60 日涨幅差。2026 年 A股半导体 7 月见顶，领先本轮美股 AI 调整约 3 个月——A股科技是全球 AI 链条的前沿哨兵。"
   },
   "margin": {
    "name": "两融·融资余额",
    "value": 2.2,
    "unit": "万亿",
-   "date": "2026-12-16",
-   "d20": -0.35,
-   "netBuy1d": -6.0,
+   "date": "2026-12-17",
+   "d20": 0.51,
+   "netBuy1d": 34.0,
    "what": "全市场散户和游资借券商的钱买股票的余额。A股最诚实的情绪指标之一——这是加了杠杆的真金白银，上涨需要它进，崩塌时它被迫撤。",
    "note": "20 日变动 >+5%＝杠杆资金跑步进场（情绪热）；<-5%＝被迫去杠杆（下跌有惯性，别急着接）。T+1 数据。"
   }
@@ -490,13 +490,9 @@
   "guide": "怎么读：从上往下是传导方向，从下往上看是定价结果。背离比绝对值更重要——HY 抖而 IG/管道不动＝局部（现在就是这个状态）；IG 跟上＝系统性升级；管道跳升＝一切让路。和黄金链的区别：黄金是「定价锚」链（变量→估值），信用是「传导」链（上游堵→下游炸），所以信用的因在上游、果在股市，动量确认换成了「股市是否已跌」。"
  },
  "gold": {
-  "price": 3714.2,
-  "chg1d": 2.07,
+  "price": 3688.0,
+  "chg1d": -1.25,
   "history": [
-   [
-    "2026-07-03",
-    4187.3
-   ],
    [
     "2026-07-06",
     4176.3
@@ -972,10 +968,14 @@
    [
     "2026-12-17",
     3714.2
+   ],
+   [
+    "2026-12-18",
+    3688.0
    ]
   ],
-  "ma20": 3692.5,
-  "vsMa20": 0.6,
+  "ma20": 3700.0,
+  "vsMa20": -0.3,
   "realRate10": {
    "value": 2.81,
    "chg20bp": -8.0
@@ -1014,19 +1014,19 @@
    }
   ],
   "envScore": 70,
-  "confirmed": true,
-  "verdict": "多头趋势确认",
-  "status": "tailwind",
+  "confirmed": false,
+  "verdict": "偏多环境·趋势未确认",
+  "status": "neutral",
   "momentum": {
-   "value": "3,714",
-   "chg": "均线上方 +0.6%",
-   "mech": "价格站上 20 日线 → 趋势资金进场",
-   "impact": "确认",
-   "dir": "fav",
+   "value": "3,688",
+   "chg": "均线下方 -0.3%",
+   "mech": "价格压在 20 日线下 → 趋势资金观望",
+   "impact": "未确认",
+   "dir": "adv",
    "note": "动量是「果」不是「因」：它不预测方向，只确认环境评分有没有兑现成趋势。"
   },
   "what": "黄金不生息，定价锚是「持有它的机会成本」= 实际利率（第一驱动，权重 70%）；美元是第二驱动（计价货币，权重 30%，2022 年后被央行购金削弱）；央行购金是结构底（不定方向、定「跌不深」）。价格动量是结果，只负责确认。",
-  "meaning": "环境评分 70/100（因：实际利率+美元），动量已确认（果：价格 vs 20日线）→ 多头趋势确认。环境和趋势同向——顺趋势持仓的最舒服状态。",
+  "meaning": "环境评分 70/100（因：实际利率+美元），动量未确认（果：价格 vs 20日线）→ 偏多环境·趋势未确认。驱动因已转好但价格还没站上趋势线——左侧观察区，别追；动量翻正（价格收复 20 日线）就是确认信号。",
   "guide": "怎么读这张图：上行三行是「因」（谁在驱动金价），中间评分条是「因的合成」，最下一行是「果」（趋势是否确认）。① 预判拐点看「因」——实际利率 20 日方向拐头，领先金价；② 动手看「果」——评分 ≥65 且价格收复 20 日线才是右侧买点；③ 「因」与「果」背离时信「因」，但等「果」确认再加仓。"
  },
  "rates": {
@@ -1038,7 +1038,7 @@
  "errors": [
   "Yahoo %5EVXV（已降级）: 429 Too Many Requests",
   "Yahoo %5EVIX（已降级）: 429 Too Many Requests",
-  "Yahoo %5ENDX（已降级）: yahoo time budget exhausted",
+  "Yahoo %5ENDX（预算耗尽，已降级）",
   "Yahoo SPY（预算耗尽，已降级）",
   "Yahoo TLT（预算耗尽，已降级）",
   "Yahoo RSP（预算耗尽，已降级）",
